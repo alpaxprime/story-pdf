@@ -1,0 +1,12 @@
+{
+  "name": "story-pdf",
+  "version": "1.0.0",
+  "description": "Create story PDFs with AI-generated images",
+  "type": "module",
+  "scripts": {
+    "build": "node src/index.js"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
